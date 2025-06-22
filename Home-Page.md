@@ -2,19 +2,6 @@
 
 Tour Escape is a modern, responsive travel and tourism website that provides an immersive experience for users looking to explore destinations and plan their next adventure.
 
-## Quick Navigation
-
-- [🚀 Getting Started](Getting-Started)
-- [🏗️ Project Structure](Project-Structure)
-- [💻 Development Guide](Development-Guide)
-- [🎨 Design System](Design-System)
-- [📋 API Documentation](API-Documentation)
-- [🚀 Deployment](Deployment)
-- [🔄 Contributing](Contributing)
-- [📝 Changelog](Changelog)
-- [❓ FAQ](FAQ)
-- [🐛 Troubleshooting](Troubleshooting)
-
 ## Project Overview
 
 Tour Escape is a dynamic travel website designed to inspire wanderlust and help travelers discover amazing destinations around the world. The platform features an elegant, user-friendly interface with interactive elements that enhance the browsing experience.
@@ -45,6 +32,6 @@ Tour Escape is a dynamic travel website designed to inspire wanderlust and help 
 ## Quick Links
 
 - [🔗 Live Demo](your-demo-url)
-- [📋 Issues](../../issues)
-- [🔄 Pull Requests](../../pulls)
-- [📈 Project Board](../../projects)
+- [📋 Issues](https://github.com/DilukM/TourEscape/issues)
+- [🔄 Pull Requests](https://github.com/DilukM/TourEscape/pulls)
+- [📈 Project Board](https://github.com/users/DilukM/projects/4)
